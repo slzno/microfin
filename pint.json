@@ -1,3 +1,9 @@
 {
-    "preset": "laravel"
+  "preset": "laravel",
+  "rules": {
+    "statement_indentation": {
+      "indent_size": 2
+    }
+  }
 }
+

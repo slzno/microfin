@@ -12,8 +12,6 @@ import { defineConfig } from 'vite';
  * @see https://laravel.com/docs/10.x/vite
  */
 export default defineConfig(({ command, mode }) => {
-  //console.log('Command:', command); // "serve" o "build"
-  //console.log('Mode:', mode); // "development" o "production"
   return {
     server: {
       watch: {
