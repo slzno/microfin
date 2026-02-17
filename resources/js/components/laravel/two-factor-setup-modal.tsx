@@ -20,7 +20,7 @@ import { useAppearance } from '@microfin/hooks/use-appearance';
 import { useClipboard } from '@microfin/hooks/use-clipboard';
 import { OTP_MAX_LENGTH } from '@microfin/hooks/use-two-factor-auth';
 import AlertError from './alert-error';
-import { Spinner } from './ui/spinner';
+import { Spinner } from '../ui/spinner';
 import { confirm } from '@microfin/routes/two-factor';
 
 function GridScanIcon() {
