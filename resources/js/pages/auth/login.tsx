@@ -28,10 +28,10 @@ type Props = {
 export default function Login({ status, canResetPassword, canRegister }: Props) {
   return (
     <AuthLayout
-      title="Log in to your account"
-      description="Enter your email and password below to log in"
+      title="Inicia sesión"
+      description="Introduce tu correo electrónico y contraseña a continuación para iniciar sesión."
     >
-      <Head title="Log in" />
+      <Head title="Inicia sesión" />
 
       <Form
         {...store.form()}

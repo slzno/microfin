@@ -1,4 +1,4 @@
-import AuthLayoutTemplate from '@microfin/layouts/auth/auth-simple-layout';
+import AuthLayoutTemplate from '@microfin/layouts/auth/auth-card-layout';
 
 export default function AuthLayout({ children, title, description, ...props }: {
   children: React.ReactNode;

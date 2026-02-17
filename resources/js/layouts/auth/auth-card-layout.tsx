@@ -10,11 +10,15 @@ import {
 } from '@microfin/components/ui/card';
 import { home } from '@microfin/routes';
 
-export default function AuthCardLayout({
-                                         children,
-                                         title,
-                                         description
-                                       }: PropsWithChildren<{
+/**
+ * A layout component for authentication pages that displays a card with a title, description, and children content.
+ *
+ * @param children
+ * @param title
+ * @param description
+ * @constructor
+ */
+export default function AuthCardLayout({ children, title, description }: PropsWithChildren<{
   name?: string;
   title?: string;
   description?: string;
