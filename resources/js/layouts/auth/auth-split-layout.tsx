@@ -1,13 +1,9 @@
 import { Link, usePage } from '@inertiajs/react';
-import AppLogoIcon from '@microfin/components/app-logo-icon';
+import AppLogoIcon from '@microfin/components/laravel/app-logo-icon';
 import type { AuthLayoutProps } from '@microfin/types';
 import { home } from '@microfin/routes';
 
-export default function AuthSplitLayout({
-                                          children,
-                                          title,
-                                          description
-                                        }: AuthLayoutProps) {
+export default function AuthSplitLayout({ children, title, description }: AuthLayoutProps) {
   const { name } = usePage().props;
 
   return (

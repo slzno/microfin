@@ -1,5 +1,5 @@
 import { Link } from '@inertiajs/react';
-import AppLogoIcon from '@microfin/components/app-logo-icon';
+import AppLogoIcon from '@microfin/components/laravel/app-logo-icon';
 import type { AuthLayoutProps } from '@microfin/types';
 import { home } from '@microfin/routes';
 

@@ -1,7 +1,7 @@
 import { Form } from '@inertiajs/react';
 import { useRef } from 'react';
-import Heading from '@microfin/components/heading';
-import InputError from '@microfin/components/input-error';
+import Heading from '@microfin/components/laravel/heading';
+import InputError from '@microfin/components/laravel/input-error';
 import { Button } from '@microfin/components/ui/button';
 import {
   Dialog,

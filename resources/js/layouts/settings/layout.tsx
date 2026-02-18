@@ -1,6 +1,6 @@
 import { Link } from '@inertiajs/react';
 import type { PropsWithChildren } from 'react';
-import Heading from '@microfin/components/heading';
+import Heading from '@microfin/components/laravel/heading';
 import { Button } from '@microfin/components/ui/button';
 import { Separator } from '@microfin/components/ui/separator';
 import { useCurrentUrl } from '@microfin/hooks/use-current-url';

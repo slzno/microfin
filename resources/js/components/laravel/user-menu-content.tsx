@@ -6,7 +6,7 @@ import {
   DropdownMenuLabel,
   DropdownMenuSeparator
 } from '@microfin/components/ui/dropdown-menu';
-import { UserInfo } from '@microfin/components/user-info';
+import { UserInfo } from '@microfin/components/laravel/user-info';
 import { useMobileNavigation } from '@microfin/hooks/use-mobile-navigation';
 import type { User } from '@microfin/types';
 import { logout } from '@microfin/routes';

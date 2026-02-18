@@ -4,10 +4,7 @@ import { AppSidebar } from '@microfin/components/app-sidebar';
 import { AppSidebarHeader } from '@microfin/components/app-sidebar-header';
 import type { AppLayoutProps } from '@microfin/types';
 
-export default function AppSidebarLayout({
-                                           children,
-                                           breadcrumbs = []
-                                         }: AppLayoutProps) {
+export default function AppSidebarLayout({ children, breadcrumbs = [] }: AppLayoutProps) {
   return (
     <AppShell variant="sidebar">
       <AppSidebar />

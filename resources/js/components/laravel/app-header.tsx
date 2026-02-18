@@ -1,6 +1,6 @@
 import { Link, usePage } from '@inertiajs/react';
 import { BookOpen, Folder, LayoutGrid, Menu, Search } from 'lucide-react';
-import { Breadcrumbs } from '@microfin/components/breadcrumbs';
+import { Breadcrumbs } from '@microfin/components/laravel/breadcrumbs';
 import { Avatar, AvatarFallback, AvatarImage } from '@microfin/components/ui/avatar';
 import { Button } from '@microfin/components/ui/button';
 import {
@@ -27,7 +27,7 @@ import {
   TooltipProvider,
   TooltipTrigger
 } from '@microfin/components/ui/tooltip';
-import { UserMenuContent } from '@microfin/components/user-menu-content';
+import { UserMenuContent } from '@microfin/components/laravel/user-menu-content';
 import { useCurrentUrl } from '@microfin/hooks/use-current-url';
 import { useInitials } from '@microfin/hooks/use-initials';
 import { cn, toUrl } from '@microfin/lib/utils';

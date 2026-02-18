@@ -1,6 +1,6 @@
 import { Head } from '@inertiajs/react';
-import AppearanceTabs from '@microfin/components/appearance-tabs';
-import Heading from '@microfin/components/heading';
+import AppearanceTabs from '@microfin/components/laravel/appearance-tabs';
+import Heading from '@microfin/components/laravel/heading';
 import AppLayout from '@microfin/layouts/app-layout';
 import SettingsLayout from '@microfin/layouts/settings/layout';
 import type { BreadcrumbItem } from '@microfin/types';

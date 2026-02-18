@@ -2,7 +2,7 @@ import { Form } from '@inertiajs/react';
 import { REGEXP_ONLY_DIGITS } from 'input-otp';
 import { Check, Copy, ScanLine } from 'lucide-react';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import InputError from '@microfin/components/input-error';
+import InputError from '@microfin/components/laravel/input-error';
 import { Button } from '@microfin/components/ui/button';
 import {
   Dialog,

@@ -1,9 +1,9 @@
 import { Form, Head } from '@inertiajs/react';
 import { ShieldBan, ShieldCheck } from 'lucide-react';
 import { useState } from 'react';
-import Heading from '@microfin/components/heading';
-import TwoFactorRecoveryCodes from '@microfin/components/two-factor-recovery-codes';
-import TwoFactorSetupModal from '@microfin/components/two-factor-setup-modal';
+import Heading from '@microfin/components/laravel/heading';
+import TwoFactorRecoveryCodes from '@microfin/components/laravel/two-factor-recovery-codes';
+import TwoFactorSetupModal from '@microfin/components/laravel/two-factor-setup-modal';
 import { Badge } from '@microfin/components/ui/badge';
 import { Button } from '@microfin/components/ui/button';
 import { useTwoFactorAuth } from '@microfin/hooks/use-two-factor-auth';
@@ -24,10 +24,14 @@ const breadcrumbs: BreadcrumbItem[] = [
   }
 ];
 
-export default function TwoFactor({
-                                    requiresConfirmation = false,
-                                    twoFactorEnabled = false
-                                  }: Props) {
+/**
+ * TwoFactor component manages the two-factor authentication settings for the user. It allows users to enable or disable 2FA, view recovery codes, and continue the setup process if they have already initiated it.
+ *
+ * @param requiresConfirmation
+ * @param twoFactorEnabled
+ * @constructor
+ */
+export default function TwoFactor({ requiresConfirmation = false, twoFactorEnabled = false }: Props) {
   const {
     qrCodeSvg,
     hasSetupData,

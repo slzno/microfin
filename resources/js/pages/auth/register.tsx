@@ -1,6 +1,6 @@
 import { Form, Head } from '@inertiajs/react';
-import InputError from '@microfin/components/input-error';
-import TextLink from '@microfin/components/text-link';
+import InputError from '@microfin/components/laravel/input-error';
+import TextLink from '@microfin/components/laravel/text-link';
 import { Button } from '@microfin/components/ui/button';
 import { Input } from '@microfin/components/ui/input';
 import { Label } from '@microfin/components/ui/label';

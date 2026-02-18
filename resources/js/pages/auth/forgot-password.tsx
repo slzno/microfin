@@ -1,7 +1,7 @@
 // Components
 import { Form, Head } from '@inertiajs/react';
 import { LoaderCircle } from 'lucide-react';
-import InputError from '@microfin/components/input-error';
+import InputError from '@microfin/components/laravel/input-error';
 import TextLink from '@microfin/components/text-link';
 import { Button } from '@microfin/components/ui/button';
 import { Input } from '@microfin/components/ui/input';

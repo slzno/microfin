@@ -1,6 +1,6 @@
 // Components
 import { Form, Head } from '@inertiajs/react';
-import TextLink from '@microfin/components/text-link';
+import TextLink from '@microfin/components/laravel/text-link';
 import { Button } from '@microfin/components/ui/button';
 import { Spinner } from '@microfin/components/ui/spinner';
 import AuthLayout from '@microfin/layouts/auth-layout';
